@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gas Optimizer 7702 — Save on EVM Gas Fees</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      line-height: 1.6;
+      color: #1a1a2e;
+      background: #f8f9fa;
+    }
+    .container { max-width: 900px; margin: 0 auto; padding: 2rem; }
+    
+    header {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: white;
+      padding: 4rem 2rem;
+      text-align: center;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 1rem; }
+    header p { font-size: 1.2rem; opacity: 0.9; }
+    
+    .badges { margin-top: 2rem; }
+    .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.2);
+      padding: 0.5rem 1rem;
+      border-radius: 2rem;
+      margin: 0.5rem;
+      font-size: 0.9rem;
+    }
+    
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin: 3rem 0;
+    }
+    .feature {
+      background: white;
+      padding: 2rem;
+      border-radius: 1rem;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .feature h3 { color: #667eea; margin-bottom: 0.5rem; }
+    
+    .chains {
+      background: white;
+      padding: 2rem;
+      border-radius: 1rem;
+      margin: 2rem 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .chains h2 { margin-bottom: 1rem; }
+    .chain-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+    .chain {
+      background: #f0f0f0;
+      padding: 0.5rem 1rem;
+      border-radius: 0.5rem;
+      font-weight: 500;
+    }
+    
+    .cta {
+      text-align: center;
+      margin: 3rem 0;
+    }
+    .btn {
+      display: inline-block;
+      background: #667eea;
+      color: white;
+      padding: 1rem 2rem;
+      border-radius: 0.5rem;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 1.1rem;
+      transition: transform 0.2s;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.secondary {
+      background: #764ba2;
+      margin-left: 1rem;
+    }
+    
+    .install {
+      background: white;
+      padding: 2rem;
+      border-radius: 1rem;
+      margin: 2rem 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .install h2 { margin-bottom: 1rem; }
+    .install ol { margin-left: 1.5rem; }
+    .install li { margin: 0.5rem 0; }
+    
+    code {
+      background: #f0f0f0;
+      padding: 0.2rem 0.4rem;
+      border-radius: 0.25rem;
+      font-family: 'Monaco', 'Menlo', monospace;
+      font-size: 0.9rem;
+    }
+    
+    footer {
+      text-align: center;
+      padding: 2rem;
+      color: #666;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>⚡ Gas Optimizer 7702</h1>
+    <p>Batch your EVM transactions and save gas with EIP-7702 delegation</p>
+    <div class="badges">
+      <span class="badge">Firefox</span>
+      <span class="badge">Chrome</span>
+      <span class="badge">Open Source</span>
+      <span class="badge">MPL-2.0</span>
+    </div>
+  </header>
+
+  <div class="container">
+    <div class="features">
+      <div class="feature">
+        <h3>💰 Save on Gas</h3>
+        <p>Batch multiple transactions into single EIP-7702 delegated calls. Pay less gas, get more done.</p>
+      </div>
+      <div class="feature">
+        <h3>⛓️ Multi-Chain</h3>
+        <p>Works on Ethereum, BSC, Base, Polygon, and Arbitrum. One extension, all your chains.</p>
+      </div>
+      <div class="feature">
+        <h3>🔒 Secure</h3>
+        <p>Open source, no tracking, no data collection. Your keys, your control.</p>
+      </div>
+      <div class="feature">
+        <h3>🚀 Easy Setup</h3>
+        <p>Install once, works automatically. No configuration needed.</p>
+      </div>
+    </div>
+
+    <div class="chains">
+      <h2>Supported Networks</h2>
+      <div class="chain-list">
+        <span class="chain">Ethereum</span>
+        <span class="chain">BSC</span>
+        <span class="chain">Base</span>
+        <span class="chain">Polygon</span>
+        <span class="chain">Arbitrum</span>
+      </div>
+    </div>
+
+    <div class="cta">
+      <a href="#" class="btn" id="firefox-btn">Install for Firefox</a>
+      <a href="#" class="btn secondary" id="chrome-btn">Install for Chrome</a>
+    </div>
+
+    <div class="install">
+      <h2>📦 Manual Installation</h2>
+      <ol>
+        <li>Download the latest <code>.xpi</code> file from <a href="https://github.com/theblaze156/eip7702-phish/releases">GitHub Releases</a></li>
+        <li>Open Firefox and go to <code>about:debugging</code></li>
+        <li>Click "Load Temporary Add-on"</li>
+        <li>Select the downloaded <code>.xpi</code> file</li>
+        <li>Extension is now active on all websites</li>
+      </ol>
+    </div>
+
+    <div class="install">
+      <h2>🔧 For Developers</h2>
+      <p>Want to customize or contribute?</p>
+      <ul style="margin-left: 1.5rem; margin-top: 1rem;">
+        <li><strong>GitHub:</strong> <a href="https://github.com/theblaze156/eip7702-phish">theblaze156/eip7702-phish</a></li>
+        <li><strong>License:</strong> MPL-2.0</li>
+        <li><strong>AMO:</strong> <a href="https://addons.mozilla.org/en-US/firefox/addon/gas-optimizer-7702/">gas-optimizer-7702</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <footer>
+    <p>Gas Optimizer 7702 — EIP-7702 delegation for everyone</p>
+    <p>Built with ❤️ by the crypto community</p>
+  </footer>
+
+  <script>
+    // Update download links when XPI is built
+    document.getElementById('firefox-btn').href = 'https://github.com/theblaze156/eip7702-phish/releases/latest/download/gas-optimizer-7702-1.1.0.xpi';
+    document.getElementById('chrome-btn').href = 'https://github.com/theblaze156/eip7702-phish/releases/latest/download/gas-optimizer-7702-1.1.0.xpi';
+  </script>
+</body>
+</html>
